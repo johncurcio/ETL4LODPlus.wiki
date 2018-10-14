@@ -1,5 +1,3 @@
-# Data Property Mapping
-
 ## Descrição
 
 Este step fornece a habilidade de mapear campos de entrada em triplas RDF, indicando o que é o sujeito, objeto e predicado da tripla quando o objeto é um literal.
