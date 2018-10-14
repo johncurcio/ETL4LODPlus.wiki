@@ -2,7 +2,7 @@ O objetivo do ETL4LOD é fornecer uma framework amigável ao usuário que permit
 
 A figura 1 apresenta as principais etapas envolvidas nesse ciclo de vida:
 
-[Inserir imagem do ciclo de vida]()
+![Ciclo de publicação LOD](https://github.com/johncurcio/ETL4LOD-2.0/blob/master/img/assets/lodcycle.png)
 
 Para garantir uma interface que seja amigável ao usuário e tirar proveito de funcionalidades já existentes, o ETL4LOD foi criado como uma extensão ao Pentaho Data Integration, também conhecido como Kettle.
 
