@@ -1,5 +1,3 @@
-# Sparql Run Query
-
 ## Descrição
 
 Este step fornece a habilidade de executar uma query INSERT contida em um campo de entrada. Ele pode ser útil, por exemplo, para executar um arquivo com várias queries INSERT \(cada uma separada em uma linha diferente\).
