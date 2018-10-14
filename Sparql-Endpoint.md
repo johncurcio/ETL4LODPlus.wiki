@@ -1,5 +1,3 @@
-# Sparql Endpoint
-
 ## Descrição
 
 Este step fornece a habilidade de extrair dados de um banco de triplas como o Virtuoso através de uma query Sparql do tipo SELECT.
@@ -55,7 +53,7 @@ A aba campos de saída mostra os campos que serão retornados pela query SELECT 
 
 ### Exemplo 1: Extraindo dados básicos
 
-Dado um banco de triplas Virtuoso rodando no endereço http://localhost:8890/sparql com os dados inseridos no exemplo do [Sparql Update Output](sparql-update-output.md), podemos extrair esses dados com as seguintes configurações:
+Dado um banco de triplas Virtuoso rodando no endereço http://localhost:8890/sparql com os dados inseridos no exemplo do [Sparql Update Output](sparql-update-output), podemos extrair esses dados com as seguintes configurações:
 
 ![Configura&#xE7;&#xE3;o do Sparql Endpoint](images/sparql_endpoint_tabse.png)
 
