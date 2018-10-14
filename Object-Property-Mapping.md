@@ -1,6 +1,6 @@
 ## Descrição
 
-Este step possui um funcionamento similar ao do [Data Property Mapping](data-property-mapping.md), porém trabalhando com URI para objetos ao invés de literais. 
+Este step possui um funcionamento similar ao do [Data Property Mapping](data-property-mapping), porém trabalhando com URI para objetos ao invés de literais. 
 
 ## Opções
 
@@ -47,7 +47,7 @@ Podemos abrir tal arquivo no Kettle usando um _File Input_ ou um _CSV Input_, co
 | &lt;http://www.lodbr.ufrj.br/Operacao/1&gt; | &lt;http://www.lodbr.ufrj.br/UF/MS&gt; |
 | &lt;http://www.lodbr.ufrj.br/Operacao/1&gt; | &lt;http://www.lodbr.ufrj.br/UF/RJ&gt; |
 
-Essas formam as entradas para o nosso step Object Property Mapping que retorna como saída um conjunto de entradas prontas para serem usados pelo [NTriples Generator](ntriples-generator.md) para criar triplas rdf:
+Essas formam as entradas para o nosso step Object Property Mapping que retorna como saída um conjunto de entradas prontas para serem usados pelo [NTriples Generator](ntriples-generator) para criar triplas rdf:
 
 | subject | predicate | object |
 | :--- | :--- | :--- |
