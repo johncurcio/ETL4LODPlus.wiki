@@ -62,7 +62,7 @@ Essas formam as entradas para o nosso step Data Property Mapping:
 
 ![Exemplo de uso do Data Property Mapping](images/data_property_mapping_example1.png)
 
-Que retorna como saída um conjunto de entradas prontas para serem usados pelo [NTriples Generator](ntriples-generator.md) para criar triplas rdf:
+Que retorna como saída um conjunto de entradas prontas para serem usados pelo [NTriples Generator](ntriples-generator) para criar triplas rdf:
 
 | subject | predicate | object | datatype | langtag |
 | :--- | :--- | :--- | :--- | :--- |
