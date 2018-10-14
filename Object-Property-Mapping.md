@@ -1,5 +1,3 @@
-# Object Property Mapping
-
 ## Descrição
 
 Este step possui um funcionamento similar ao do [Data Property Mapping](data-property-mapping.md), porém trabalhando com URI para objetos ao invés de literais. 
