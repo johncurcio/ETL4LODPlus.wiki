@@ -1,5 +1,3 @@
-# NTriples Generator
-
 ## Descrição
 
 Este step provê a habilidade de transformar os dados de entrada em sentenças RDF no formato NTripe que podem ser posteriormente usadas pelo [Sparql Update Output ](sparql-update-output.md)para inserir esses dados um endpoint Sparql como o Virtuoso. 
