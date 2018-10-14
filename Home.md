@@ -2,7 +2,7 @@ O objetivo do ETL4LOD é fornecer uma framework amigável ao usuário que permit
 
 A figura 1 apresenta as principais etapas envolvidas nesse ciclo de vida:
 
-![Ciclo de publicação LOD](https://github.com/johncurcio/ETL4LOD-2.0/blob/master/img/assets/lodcycle.png)
+![Ciclo de publicação LOD](images/lodcycle.png)
 
 Para garantir uma interface que seja amigável ao usuário e tirar proveito de funcionalidades já existentes, o ETL4LOD foi criado como uma extensão ao Pentaho Data Integration, também conhecido como Kettle.
 
@@ -28,7 +28,14 @@ O pré-processamento de dados no Kettle pode ser subdivido em duas etapas: entra
 
 A entrada de dados envolve steps que sejam usados para carregar os dados necessários para o Kettle, estejam eles em arquivos de texto, xml, csv ou em um banco de dados. Os steps mais usados para o trabalho com dados interligados são:
 
------ TABELA DE STEP DE DADOS ------
+| Step | Descrição |
+| :---: | :--- |
+| ![](images/text_input_step.png) | Leitura de arquivos de quaisquer arquivos de texto |
+| ![](images/csv_input_step.png) | Leitura de arquivos de texto separados por vírgula |
+| ![](images/table_input_step.png) | Leitura de uma tabela num banco de dados |
+| ![](images/excel_input_step.png) | Leitura de um arquivo xls ou xlst |
+| ![](images/json_input_step.png) | Leitura de um arquivo json ou json-ld |
+| ![](images/xml_input_step.png) | Leitura de arquivos xml, incluindo owl ou rdf |
 
 Os steps de entrada de dados geralmente possuem um step correspondente para a saída de dados que permite salvar os dados naquele formato. Como o processo de triplificação geralmente envolve salvar os dados num endpoint sparql ou em rdf não falaremos sobre todos esses steps de saída.
 
@@ -38,4 +45,12 @@ Nesta categoria entram os plugins mais usados para remover inconsistências de d
 
 ## Triplificação
 
----- TABELA COM PLUGINS DE TRIPLIFICAÇÃO ---- 
+| Plugin | Manual | Descrição |
+| :---: | :---: | :--- |
+| ![](images/dpm_icon.png) | [link](data-property-mapping.md) | Mapeia triplas RDF, onde o objeto é um valor literal |
+| ![](images/opm_icon.png) | [link](object-property-mapping.md) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
+| ![](images/ng_icon.png) | [link](ntriples-generator.md) | Converte sentenças RDF em NTriple |
+| ![](images/suo_icon.png) | [link](sparql-update-output.md) | Carrega triplas RDF em um banco de triplas como o Vituoso |
+| ![](images/se_icon.png) | [link](sparql-endpoint.md) | Extrai dados de um SPARQL Endpoint |
+| ![](images/srq_icon.png) | [link](sparql-run-query.md) | Executa uma query SPARQL |
+| ![](images/annotator_icon.png) | [link](annotator.md) | Anota uma tripla com termos de vocabulários e ontologias |
