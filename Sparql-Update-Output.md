@@ -1,5 +1,3 @@
-# Sparql Update Output
-
 ## Descrição
 
 Este step fornece a possibilidade de inserir triplas RDF num banco de triplas como o Virtuoso usando a linguagem Sparql.
@@ -40,7 +38,7 @@ Este step fornece a possibilidade de inserir triplas RDF num banco de triplas co
 
 ### Exemplo 1: Inserindo dados
 
-Suponha que os seguintes dados sejam retornados de um step [NTriples Generator](ntriples-generator.md):
+Suponha que os seguintes dados sejam retornados de um step [NTriples Generator](ntriples-generator):
 
 | ntriple |
 | :--- |
