@@ -42,7 +42,7 @@ Esta aba fornece a possibilidade de indicar todo o mapeamento do sujeito com os 
 
 ### Exemplo 1: Exemplo básico
 
-![](images/data_property_mapping_transformation%20%281%29.png)
+![](images/data_property_mapping_transformation.png)
 
 Seja um arquivo .csv como descrito na tabela abaixo:
 
