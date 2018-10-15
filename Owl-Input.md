@@ -8,6 +8,8 @@ Este step fornece a habilidade de gerenciar ontologias e vocabulários dentro do
 
 Esta aba fornece a habilidade de adicionar as ontologias via arquivo ou via busca no LOV. 
 
+![](images/owlinput_ontologias.png)
+
 | Opção | Descrição |
 | :--- | :--- |
 | Nome/URI da Ontologia | Nome do vocabulário ou ontologia a ser buscado no LOV, por exemplo, foaf, dcterms, ou dbpedia |
@@ -21,6 +23,8 @@ Esta aba fornece a habilidade de adicionar as ontologias via arquivo ou via busc
 
 Esta aba fornece a habilidade de selecionar os termos da ontologia que irão para saída. Se nada for selecionado, então todos os termos serão retornados para saída!
 
+![](images/owlinput_selecao.png)
+
 | Opção | Descrição |
 | :--- | :--- |
 | Carregar | Carrega todos os termos das ontologias pesquisadas em Ontologias |
@@ -32,7 +36,9 @@ Esta aba fornece a habilidade de selecionar os termos da ontologia que irão par
 
 ### Campos de Saída
 
-Esta aba fornece a habilidade de indicar o nome dos campos de saída para os prefixos e os termos das ontologias. 
+Esta aba fornece a habilidade de indicar o nome dos campos de saída para os prefixos e os termos das ontologias.
+
+![](images/owlinput_saida.png) 
 
 | Opção | Descrição |
 | :--- | :--- |
