@@ -1,3 +1,5 @@
+![](images/logo_big.png)
+
 O objetivo do ETL4LOD é fornecer uma framework amigável ao usuário que permita a manutenção da etapa de publicação do ciclo de vida de dados do tipo LOD.
 
 A figura 1 apresenta as principais etapas envolvidas nesse ciclo de vida:
