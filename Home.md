@@ -47,10 +47,13 @@ Nesta categoria entram os plugins mais usados para remover inconsistências de d
 
 | Plugin | Manual | Descrição |
 | :---: | :---: | :--- |
-| ![](images/dpm_icon.png) | [link](data-property-mapping.md) | Mapeia triplas RDF, onde o objeto é um valor literal |
-| ![](images/opm_icon.png) | [link](object-property-mapping.md) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
-| ![](images/ng_icon.png) | [link](ntriples-generator.md) | Converte sentenças RDF em NTriple |
-| ![](images/suo_icon.png) | [link](sparql-update-output.md) | Carrega triplas RDF em um banco de triplas como o Vituoso |
-| ![](images/se_icon.png) | [link](sparql-endpoint.md) | Extrai dados de um SPARQL Endpoint |
-| ![](images/srq_icon.png) | [link](sparql-run-query.md) | Executa uma query SPARQL |
-| ![](images/annotator_icon.png) | [link](annotator.md) | Anota uma tripla com termos de vocabulários e ontologias |
+| ![](images/dpm_icon.png) | [link](data-property-mapping) | Mapeia triplas RDF, onde o objeto é um valor literal |
+| ![](images/opm_icon.png) | [link](object-property-mapping) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
+| ![](images/ng_icon.png) | [link](ntriples-generator) | Converte sentenças RDF em NTriple |
+| ![](images/suo_icon.png) | [link](sparql-update-output) | Carrega triplas RDF em um banco de triplas como o Vituoso |
+| ![](images/se_icon.png) | [link](sparql-endpoint) | Extrai dados de um SPARQL Endpoint |
+| ![](images/srq_icon.png) | [link](sparql-run-query) | Executa uma query SPARQL |
+| ![](images/annotator_icon.png) | [link](annotator) | Anota uma tripla com termos de vocabulários e ontologias |
+| ![](images/owlinput_icon.png) | [link](owl-input) | Gerencia e busca ontologias e vocabulários |
+| ![](images/datacube_icon.png) | [link](data-cube) | Permite trabalhar com o vocabulário DataCube |
+| ![](images/turtlegenerator_icon.png) | [link](turtle-generator) | Converte arquivos .csv para .rdf em turtle |
