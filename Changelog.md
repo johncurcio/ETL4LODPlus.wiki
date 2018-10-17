@@ -28,3 +28,18 @@
 ### Added
 
 - adicionado plugin OwlInput
+
+## v1.4
+
+### Added
+
+- adicionada a dependência a libthrift, jena-shaded-guava e commons-compress a SparqlEndpoin e OwlInput
+
+### Removed
+
+- removida a dependência do SparqlEndpoint as libs icu4j, lucene, slf4j, stax e wstx-asl
+
+### Changed
+
+- jena core, base, arq, iri foram atualizadas para versão 3.8.0 nos plugins SparqlEndpoint e OwlInput
+- validação da query no SparqlEndpoint mudada para usar a exceção QueryParseException
