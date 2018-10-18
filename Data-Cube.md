@@ -39,3 +39,34 @@ Aba que permite definir as URIs de um conjunto de prefixos pré-definidos que po
 | Campo de saída | Define o campo onde o arquivo Turtle será colocado |
 
 ## Exemplos
+
+### Exemplo 1: Uso básico
+
+
+
+Dado um arquivo csv com as seguintes dimensões:
+
+| year | geo | measure |
+| :--- | :--- | :--- |
+| Y2001 | DE | 1500 |
+| Y2002 | DE | 2000 |
+
+A execução do Data Cube gera as seguintes Observations:
+
+```
+ex:ob0 a cube:Observation;
+    cube:dataSet ex:dataset;
+    exProp:year ex:Y2001;
+    exProp:geo ex:DE;
+    exProp:unit "Value";
+    exProp:value "1500"^^https://www.w3.org/2001/XMLSchema#float;
+    rdfs:label "".
+
+ex:ob1 a cube:Observation;
+    cube:dataSet ex:dataset;
+    exProp:year ex:Y2002;
+    exProp:geo ex:DE;
+    exProp:unit "Value";
+    exProp:value "2000"^^https://www.w3.org/2001/XMLSchema#float;
+    rdfs:label "".
+```
