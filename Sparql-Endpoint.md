@@ -67,7 +67,7 @@ Após a execução desse step, ele retorna os seguintes campos de saída:
 
 | spaql\_s | sparql\_p | sparql\_o |
 | :--- | :--- | :--- |
-| http://www.lodbr.ufrj.br/Operacao/1 | http://lodbr.ufrj.br/ano\_acao\_fiscal | 2009 |
+| http://www.lodbr.ufrj.br/Operacao/1 | http://lodbr.ufrj.br/ano_acao_fiscal | 2009 |
 
 
 
