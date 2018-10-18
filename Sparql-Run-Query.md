@@ -1,8 +1,8 @@
 ## Descrição
 
-Este step fornece a habilidade de executar uma query INSERT contida em um campo de entrada. Ele pode ser útil, por exemplo, para executar um arquivo com várias queries INSERT \(cada uma separada em uma linha diferente\).
+Este step fornece a habilidade de executar uma query contida em um campo de entrada. Ele pode ser útil, por exemplo, para executar um arquivo com várias queries INSERT \(cada uma separada em uma linha diferente\).
 
-**Nota:** O Sparql Run Query foi criado para executar queries de INSERT, porém ele é capaz de executar qualquer query Sparql que não seja de busca. 
+**Nota:** O Sparql Run Query é capaz de executar qualquer query Sparql que não seja de busca. 
 
 ## Opções
 
