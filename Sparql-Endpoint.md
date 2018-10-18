@@ -65,7 +65,7 @@ Dado um banco de triplas Virtuoso rodando no endereço http://localhost:8890/spa
 
 Após a execução desse step, ele retorna os seguintes campos de saída:
 
-| spaql\_s | sparql\_p | sparql\_o |
+| spaql_s | sparql_p | sparql_o |
 | :--- | :--- | :--- |
 | http://www.lodbr.ufrj.br/Operacao/1 | http://lodbr.ufrj.br/ano_acao_fiscal | 2009 |
 
