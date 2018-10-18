@@ -42,7 +42,7 @@ Aba que permite definir as URIs de um conjunto de prefixos pré-definidos que po
 
 ### Exemplo 1: Uso básico
 
-
+![Data Cube Screen](images/data_cube_example1.png)
 
 Dado um arquivo csv com as seguintes dimensões:
 
