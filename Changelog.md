@@ -44,3 +44,17 @@
 - jena core, base, arq, iri foram atualizadas para versão 3.8.0 nos plugins SparqlEndpoint e OwlInput
 - validação da query no SparqlEndpoint mudada para usar a exceção QueryParseException
 - DataCube modificado para aceitar N dimensões e N medidas
+
+## v1.5
+
+### Added
+
+- steps que trabalham com grafos adicionados: GraphTriplify, GraphSemanticLevelMarker, GraphSparqlEndpoint
+
+### Changed
+
+- steps que trabalham com grafos atualizados para o jena 3 e a xstream 1.4
+
+### Removed
+
+- retrocompatibilidade com arquivos do kettle 4 do GraphSparqlEndpoint foi removida
