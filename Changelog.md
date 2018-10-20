@@ -58,3 +58,13 @@
 ### Removed
 
 - retrocompatibilidade com arquivos do kettle 4 do GraphSparqlEndpoint foi removida
+
+## v1.5.1
+
+### Changed
+
+- plugin.xml agora tem suas versões geradas automaticamente pelo maven
+
+### Removed
+
+- dependência any23 nquads do SparqlUpdateOutput
