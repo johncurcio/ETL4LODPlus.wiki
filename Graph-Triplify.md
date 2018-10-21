@@ -1,6 +1,6 @@
 ## Descrição
 
-Este step converte um grafo RDF em triplas <sujeito> <predicado> <object>. 
+Este step converte um grafo RDF em triplas sujeito, predicado, object. 
 
 ## Opções
 
