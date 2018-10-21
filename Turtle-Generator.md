@@ -35,5 +35,11 @@ Este step tem a funcionalidade de transformar um arquivo .csv em RDF/Turtle dado
 
 ### Definição da hierarquia
 
+![](images/turtlegenerator_depara.png)
 
-## Exemplos
+| Opção | Descrição |
+| :--- | :--- |
+| Propriedade em que o valor (atributo) está | Campo do .csv que contenha o valor do atributo |
+| Inserir o valor do atributo ("de", "xx") | Valor "de" do de-para do atributo |
+| Inserir uma label para esse atributo | Descrição do atributo |
+| Inserir a qual hierarquia esse atributo pertence ("para", "yy") | Valor "para" do de-para do atributo |
