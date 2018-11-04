@@ -69,6 +69,12 @@
 
 - dependência any23 nquads do SparqlUpdateOutput
 
+## v1.6
+
+### Added
+
+- i18n adicionado para todos os plugins
+
 ## v1.7
 
 ### Added
