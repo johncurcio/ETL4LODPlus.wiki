@@ -68,3 +68,9 @@
 ### Removed
 
 - dependência any23 nquads do SparqlUpdateOutput
+
+## v1.7
+
+### Added
+
+- Link Discovery Tool que integra o Silk Single Machine ao Kettle
