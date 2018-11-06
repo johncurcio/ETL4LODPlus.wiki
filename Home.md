@@ -106,7 +106,21 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 Na criação de fluxos no Kettle, algumas boas práticas podem ser adotadas:
 
 1) **Sempre nomeie os steps utilizados no seu fluxo.** Cada step no Kettle é como uma variável num código, e um código legível precisa ter suas variáveis bem nomeadas. Portanto, é importante sempre dar um nome semântico aos steps utilizados.
+
+![Do it, dont do it](images/yes_no_naming.png)
+
 2) **Fluxos devem preferencialmente ir de cima para baixo.** É uma boa prática do kettle que todas as setas do seu fluxo sempre apontem para baixo. Dessa forma, a leitura do .ktr fica mais fluída e fica mais simples saber de onde o fluxo vem e para onde o fluxo vai.
-3) **Quando necessário, use a caixa de comentários do Kettle para explicar o seu fluxo.** Alguns fluxos ficam inevitavelmente complexos. Por esse motivo, o Kettle permite que notas sejam adicionadas ao seu fluxo (só clicar com o botão direito no ktr). Essas notas podem ser usadas para explicar um pedaço complexo do seu fluxo ou organizar melhor o fluxo. 
+
+![Do it, dont do it](images/yes_no_structuring.png)
+
+3) **Quando necessário, use a caixa de comentários do Kettle para explicar o seu fluxo.** Alguns fluxos ficam inevitavelmente complexos. Por esse motivo, o Kettle permite que notas sejam adicionadas ao seu fluxo (só clicar com o botão direito no ktr). Essas notas podem ser usadas para explicar um pedaço complexo do seu fluxo ou organizar melhor o fluxo.
+
+![Do it, dont do it](images/yes_no_commenting.png)
+
 4) **Use variáveis do Kettle.** O Kettle permite a adição de variáveis de ambiente que devem ser usadas quando o seu fluxo possuir algum input/output específico da sua máquina ou execução. Se um fluxo possui uma entrada de dados, não se deve colocar, por exemplo, o caminho /dados/rdf/ontologia.owl no step. Esse tipo de dado que precisa ser substituído dependendo de onde o ktr é executado deveria ficar em uma variável ${OWLINPUT}, dessa forma quando outra pessoa tiver de executar o seu fluxo não será necessário alterar nenhum step, somente as variáveis do ambiente. 
+
+![Do it, dont do it](images/yes_no_variables.png)
+
 5) **Use a opção de alinhar e distribuir do Kettle.** O Kettle possui a opção no botão direito do mouse de alinhar/distribuir os steps selecionados. Essa função é boa para ordenar para que eles sempre fiquem na mesma posição e com a mesma quantidade de espaço entre eles. 
+
+![Do it, dont do it](images/yes_no_alignment.png)
