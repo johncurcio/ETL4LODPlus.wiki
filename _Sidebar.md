@@ -6,6 +6,7 @@
     * [Graph Semantic Level Marker](graph-semantic-level-marker)
     * [Graph Sparql Endpoint](graph-sparql-endpoint)
     * [Graph Triplify](graph-triplify)
+    * [Link Discovery Tool](Link-Discovery-Tool)
     * [Object Property Mapping](object-property-mapping)
     * [Owl Input](owl-input)
     * [NTriples Generator](ntriples-generator)
