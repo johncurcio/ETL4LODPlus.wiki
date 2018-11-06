@@ -47,13 +47,13 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 
 | Step | Descrição |
 | :---: | :--- |
-| Calculator | Permite que operações númericas sejam feitas entre duas colunas do fluxo, como a soma entre a coluna A e a coluna B (A+B). |
-| Replace in String | Permite substituir uma string (ou substring) numa coluna A com um valor de outro campo ou um valor fixo dado um [regex do kettle](https://wiki.pentaho.com/display/EAI/Regex+Evaluation). Esse step é útil para remover, por exemplo, tudo o que não é caracter A-Za-z de uma String. |
-| Select Values | Permite renomear colunas, adicionar metadados a colunas, ou remover colunas do fluxo. |
-| Sort Rows | Ordena todo o fluxo por uma coluna |
-| Split Fields | Quebra uma coluna em N outras colunas dado um delimitador. Pode ser usado, por exemplo, para separar 20/10/2018 em 20 10 2018 quando quebrados pelo delimitador / |
-| String Operations | Permite aplicar operações como converter para lowercase em Strings |
-| Strings Cut | Permite extrair uma substring de uma string no fluxo | 
+| ![Calculator](images/calculator_icon.png) | Permite que operações númericas sejam feitas entre duas colunas do fluxo, como a soma entre a coluna A e a coluna B (A+B). |
+| ![Replace in String](images/replace_icon.png) | Permite substituir uma string (ou substring) numa coluna A com um valor de outro campo ou um valor fixo dado um [regex do kettle](https://wiki.pentaho.com/display/EAI/Regex+Evaluation). Esse step é útil para remover, por exemplo, tudo o que não é caracter A-Za-z de uma String. |
+| ![Select Values](images/select_icon.png) | Permite renomear colunas, adicionar metadados a colunas, ou remover colunas do fluxo. |
+| ![Sort Rows](images/sort_icon.png) | Ordena todo o fluxo por uma coluna |
+| ![Split Fields](images/split_icon.png) | Quebra uma coluna em N outras colunas dado um delimitador. Pode ser usado, por exemplo, para separar 20/10/2018 em 20 10 2018 quando quebrados pelo delimitador / |
+| ![String Operations](images/operations_icon.png) | Permite aplicar operações como converter para lowercase em Strings |
+| ![Strings Cut](images/cut_icon.png) | Permite extrair uma substring de uma string no fluxo | 
 
 ### Flow
 
@@ -61,10 +61,10 @@ Nesta categoria estão as condicionais do Kettle. Elas servem para separar ou pa
 
 | Step | Descrição |
 | :---: | :--- |
-| Abort | Força uma transformação a terminar quando chega nesse step. É útil para parar uma transformação caso uma condição seja verdadeira. |
-| Dummy | Não faz nada. É bom para testes de preview ou para juntar fluxos diferentes. |
-| Fiter Rows | É o if-then-else do Kettle |
-| Switch / Case | É o switch case do Kettle |
+| ![Abort](images/abort_icon.png) | Força uma transformação a terminar quando chega nesse step. É útil para parar uma transformação caso uma condição seja verdadeira. |
+| ![Dummy](images/dummy_icon.png) | Não faz nada. É bom para testes de preview ou para juntar fluxos diferentes. |
+| ![Filter Rows](images/filter_icon.png)  | É o if-then-else do Kettle |
+| ![Switch / Case](images/switch_icon.png)| É o switch case do Kettle |
 
 ### Scripting
 
@@ -72,8 +72,8 @@ Nesta categoria estão os steps que permitem a execução de um script em alguma
 
  Step | Descrição |
 | :---: | :--- |
-| Formula | É usado para criar fórmulas com Strings ou números. É útil para adicionar "<>" as URI do fluxo. |
-| Modified Java Script Value | É um step que só deve ser usado como último recurso por ser lento. Permite executar um script javascript nas colunas do fluxo. |
+| ![Formula](images/formula_icon.png) | É usado para criar fórmulas com Strings ou números. É útil para adicionar "<>" as URI do fluxo. |
+| ![Modified Java Script Value](images/javascript_icon.png) | É um step que só deve ser usado como último recurso por ser lento. Permite executar um script javascript nas colunas do fluxo. |
 
 ### Lookup
 
@@ -81,7 +81,7 @@ Nesta categoria encontram-se os steps para busca de dados em bancos, fluxos ou p
 
 | Step | Descrição |
 | :---: | :--- |
-| Database Lookup | Faz um select em uma tabela do banco de dados e retorna as colunas selecionadas para o fluxo |
+| ![Database Lookup](images/lookup_icon.png) | Faz um select em uma tabela do banco de dados e retorna as colunas selecionadas para o fluxo |
 
 ### Joins
 
@@ -89,7 +89,7 @@ Nesta categoria estão os steps para unir dois fluxos de entrada em um de saída
 
 | Step | Descrição |
 | :---: | :--- |
-| Merge Join | Faz literalmente um join (LEFT, FULL, RIGHT) entre duas tabelas ou fluxos do Kettle |
+| ![Merge Join](images/merge_icon.png) | Faz literalmente um join (LEFT, FULL, RIGHT) entre duas tabelas ou fluxos do Kettle |
 
 
 ## LinkedDataBR: Triplificação
@@ -101,9 +101,9 @@ Nesta categoria estão todos os plugins criados para o ETL4LOD+ que servem para 
 | ![](images/annotator_icon.png) | [link](annotator) | Anota uma tripla com termos de vocabulários e ontologias |
 | ![](images/datacube_icon.png) | [link](data-cube) | Permite trabalhar com o vocabulário DataCube |
 | ![](images/dpm_icon.png) | [link](data-property-mapping) | Mapeia triplas RDF, onde o objeto é um valor literal |
-| Graph Semantic Level Marker | [link](graph-semantic-level-marker) | Analisa um Grafo RDF de entrada e anota suas triplas com um nível semântico |
-| Graph Sparql Endpoint | [link](graph-sparql-endpoint) | Executa queries do tipo CONSTRUCT ou DESCRIBE num Endpoint SPARQL e retorna um grafo RDF |
-| Graph Triplify | [link](graph-triplify) | Converte um grafo RDF em triplas no formato N-Triples |
+| ![Graph Semantic Level Marker](images/semantic_marker_icon.png) | [link](graph-semantic-level-marker) | Analisa um Grafo RDF de entrada e anota suas triplas com um nível semântico |
+| ![Graph Sparql Endpoint](images/graph_sparql_icon.png) | [link](graph-sparql-endpoint) | Executa queries do tipo CONSTRUCT ou DESCRIBE num Endpoint SPARQL e retorna um grafo RDF |
+| ![Graph Triplify](images/graph_triplify_icon.png) | [link](graph-triplify) | Converte um grafo RDF em triplas no formato N-Triples |
 | ![](images/link_icon.png) | [link](Link-Discovery-Tool) | Faz a ligação de arquivos e sparql endpoints usando o silk |
 | ![](images/ng_icon.png) | [link](ntriples-generator) | Converte sentenças RDF em NTriple |
 | ![](images/opm_icon.png) | [link](object-property-mapping) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
