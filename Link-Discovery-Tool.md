@@ -17,9 +17,9 @@ Este step fornece a habilidade de fazer a ligação entre duas fontes de dados R
 
 ### Prefixos
 
-![](images/ldt_prefixes_example1.png)
-
 A aba de fornece a facilidade e descrever todos os prefixos que serão usados em Linkage Rules.  
+
+![](images/ldt_prefixes_example1.png)
 
 | Opção | Descrição |
 | :--- | :--- |
@@ -30,9 +30,9 @@ A aba de fornece a facilidade e descrever todos os prefixos que serão usados em
 
 ### Linkage Rules
 
-![](images/ldt_linkage_example1.png)
-
 Esta aba permite a criação de um grafo simplificado do Silk com n métricas e uma agregação. Por limitações da UI do Kettle, não é possível atualmente mais de uma agregação.
+
+![](images/ldt_linkage_example1.png)
 
 | Opção | Descrição |
 | :--- | :--- |
@@ -44,6 +44,8 @@ Esta aba permite a criação de um grafo simplificado do Silk com n métricas e 
 
 ### Output
 
+Aba que permite definir o tipo de saída, arquivo ou SPARQL Endpoint, que o resultado do Silk será salvo.
+
 ![](images/ldt_output_example1.png)
 
 | Opção | Descrição |
@@ -52,3 +54,7 @@ Esta aba permite a criação de um grafo simplificado do Silk com n métricas e 
 | Output to a Sparql Endpoint? | Marcar caso a saída do Silk for para um Endpoint Sparql |
 | Endpoint URL | URL do endpoint SPARQL onde a saída do Silk será escrita |
 | Graph | Nome do grafo no Endpoint URL onde a saída será escrita |
+
+## Exemplos
+
+### Exemplo 1: Alinhamento de Países
