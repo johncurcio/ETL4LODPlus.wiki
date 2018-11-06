@@ -6,7 +6,7 @@ Este step fornece a habilidade de fazer a ligação entre duas fontes de dados R
 
 ### Data Sources
 
-Aba que permite definit a entrada de dados a ser usada pelo Silk na hora de fazer a ligação.
+Aba que permite definir a entrada de dados a ser usada pelo Silk na hora de fazer a ligação. Caso um arquivo de configuração SLS seja carregado no step, todos os outros campos serão ignorados, dando preferência ao arquivo carregado.
 
 ![](images/ldt_datasources_example1.png)
 
