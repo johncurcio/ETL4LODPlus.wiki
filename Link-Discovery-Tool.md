@@ -6,6 +6,8 @@ Este step fornece a habilidade de fazer a ligação entre duas fontes de dados R
 
 ### Data Sources
 
+![](images/ldt_datasources_example1.png)
+
 | Opção | Descrição |
 | :--- | :--- |
 | Config File | Arquivo .xml no formato SLS com a configuração da ligação a ser feita. Esse arquivo é gerado pelo Silk durante a criação do grafo de ligação. |
@@ -14,6 +16,8 @@ Este step fornece a habilidade de fazer a ligação entre duas fontes de dados R
 | Restriction | Restrição a ser aplicada aos dados fontes/alvo para filtrar o que é ligado |
 
 ### Prefixos
+
+![](images/ldt_prefixes_example1.png)
 
 A aba de fornece a facilidade e descrever todos os prefixos que serão usados em Linkage Rules.  
 
@@ -26,6 +30,8 @@ A aba de fornece a facilidade e descrever todos os prefixos que serão usados em
 
 ### Linkage Rules
 
+![](images/ldt_linkage_example1.png)
+
 Esta aba permite a criação de um grafo simplificado do Silk com n métricas e uma agregação. Por limitações da UI do Kettle, não é possível atualmente mais de uma agregação.
 
 | Opção | Descrição |
@@ -37,6 +43,8 @@ Esta aba permite a criação de um grafo simplificado do Silk com n métricas e 
 | Metric | Métrica a ser usada para comparar o Source Path com o Target Path, por exemplo, igualdade |
 
 ### Output
+
+![](images/ldt_output_example1.png)
 
 | Opção | Descrição |
 | :--- | :--- |
