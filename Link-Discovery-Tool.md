@@ -6,6 +6,8 @@ Este step fornece a habilidade de fazer a ligação entre duas fontes de dados R
 
 ### Data Sources
 
+Aba que permite definit a entrada de dados a ser usada pelo Silk na hora de fazer a ligação.
+
 ![](images/ldt_datasources_example1.png)
 
 | Opção | Descrição |
