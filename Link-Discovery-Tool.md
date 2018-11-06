@@ -60,3 +60,14 @@ Aba que permite definir o tipo de saída, arquivo ou SPARQL Endpoint, que o resu
 ## Exemplos
 
 ### Exemplo 1: Alinhamento de Países
+
+O exemplo a seguir é baseado no exemplo disponível na [joinup](https://joinup.ec.europa.eu/document/tutorial-use-silk-aligning-controlled-vocabularies), no qual estamos buscando uma ligação do tipo owl:sameAs entre países em arquivos RDF diferentes. 
+
+Os prints acima mostram a configuração necessária para reproduzir o exemplo da joinup. Quando o step termina de executar, 220 links são encontrados na forma:
+
+```
+<http://publications.europa.eu/resource/authority/country/VEN>  <http://www.w3.org/2002/07/owl#sameAs>  <http://id.loc.gov/vocabulary/countries/ve> .
+<http://publications.europa.eu/resource/authority/country/CZE>  <http://www.w3.org/2002/07/owl#sameAs>  <http://id.loc.gov/vocabulary/countries/xr> .
+<http://publications.europa.eu/resource/authority/country/LVA>  <http://www.w3.org/2002/07/owl#sameAs>  <http://id.loc.gov/vocabulary/countries/lv> .
+...
+```
