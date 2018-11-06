@@ -47,7 +47,7 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 
 | Step | Descrição |
 | :---: | :--- |
-| <img src="images/calculator_icon.png" width="200" height="60"> | Permite que operações númericas sejam feitas entre duas colunas do fluxo, como a soma entre a coluna A e a coluna B (A+B). |
+| <img src="images/calculator_icon.png" width="250" height="60"> | Permite que operações númericas sejam feitas entre duas colunas do fluxo, como a soma entre a coluna A e a coluna B (A+B). |
 | ![Replace in String](images/replace_icon.png) | Permite substituir uma string (ou substring) numa coluna A com um valor de outro campo ou um valor fixo dado um [regex do kettle](https://wiki.pentaho.com/display/EAI/Regex+Evaluation). Esse step é útil para remover, por exemplo, tudo o que não é caracter A-Za-z de uma String. |
 | ![Select Values](images/select_icon.png) | Permite renomear colunas, adicionar metadados a colunas, ou remover colunas do fluxo. |
 | ![Sort Rows](images/sort_icon.png) | Ordena todo o fluxo por uma coluna |
