@@ -1,6 +1,8 @@
 ## Descrição
 
-Este step converte um grafo RDF em triplas sujeito, predicado, object. 
+Este step converte um grafo RDF em triplas sujeito, predicado, objeto. É um step idêntico ao [N-Triples Generator](ntriples-generator). 
+
+![](images/graph_triplify_example.png)
 
 ## Opções
 
