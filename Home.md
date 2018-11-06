@@ -59,3 +59,4 @@ Nesta categoria entram os plugins mais usados para remover inconsistências de d
 | ![](images/owlinput_icon.png) | [link](owl-input) | Gerencia e busca ontologias e vocabulários |
 | ![](images/datacube_icon.png) | [link](data-cube) | Permite trabalhar com o vocabulário DataCube |
 | ![](images/turtlegenerator_icon.png) | [link](turtle-generator) | Converte arquivos .csv para .ttl |
+| ![](images/link_icon.png) | [link](Link-Discovery-Tool) | Faz a ligação de arquivos e sparql endpoints usando o silk |
