@@ -57,6 +57,8 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 
 ### Flow
 
+Nesta categoria estão as condicionais do Kettle. Elas servem para separar ou para o fluxo dependendo de alguma condição específica. 
+
 | Step | Descrição |
 | :---: | :--- |
 | Abort | Força uma transformação a terminar quando chega nesse step. É útil para parar uma transformação caso uma condição seja verdadeira. |
@@ -66,6 +68,8 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 
 ### Scripting
 
+Nesta categoria estão os steps que permitem a execução de um script em alguma linguagem aceita pela Kettle, como SQL ou javascript. 
+
  Step | Descrição |
 | :---: | :--- |
 | Formula | É usado para criar fórmulas com Strings ou números. É útil para adicionar "<>" as URI do fluxo. |
@@ -73,33 +77,41 @@ Nesta categoria se encontram os steps que servem para modificar as entradas em u
 
 ### Lookup
 
+Nesta categoria encontram-se os steps para busca de dados em bancos, fluxos ou páginas da web.
+
 | Step | Descrição |
 | :---: | :--- |
 | Database Lookup | Faz um select em uma tabela do banco de dados e retorna as colunas selecionadas para o fluxo |
 
-
 ### Joins
+
+Nesta categoria estão os steps para unir dois fluxos de entrada em um de saída.
 
 | Step | Descrição |
 | :---: | :--- |
 | Merge Join | Faz literalmente um join (LEFT, FULL, RIGHT) entre duas tabelas ou fluxos do Kettle |
 
 
-## Triplificação
+## LinkedDataBR: Triplificação
+
+Nesta categoria estão todos os plugins criados para o ETL4LOD+ que servem para criação de dados conectados.
 
 | Plugin | Manual | Descrição |
 | :---: | :---: | :--- |
+| ![](images/annotator_icon.png) | [link](annotator) | Anota uma tripla com termos de vocabulários e ontologias |
+| ![](images/datacube_icon.png) | [link](data-cube) | Permite trabalhar com o vocabulário DataCube |
 | ![](images/dpm_icon.png) | [link](data-property-mapping) | Mapeia triplas RDF, onde o objeto é um valor literal |
-| ![](images/opm_icon.png) | [link](object-property-mapping) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
+| Graph Semantic Level Marker | [link](graph-semantic-level-marker) | Analisa um Grafo RDF de entrada e anota suas triplas com um nível semântico |
+| Graph Sparql Endpoint | [link](graph-sparql-endpoint) | Executa queries do tipo CONSTRUCT ou DESCRIBE num Endpoint SPARQL e retorna um grafo RDF |
+| Graph Triplify | [link](graph-triplify) | Converte um grafo RDF em triplas no formato N-Triples |
+| ![](images/link_icon.png) | [link](Link-Discovery-Tool) | Faz a ligação de arquivos e sparql endpoints usando o silk |
 | ![](images/ng_icon.png) | [link](ntriples-generator) | Converte sentenças RDF em NTriple |
+| ![](images/opm_icon.png) | [link](object-property-mapping) | Mapeia triplas RDF, onde o objeto de saída é uma URI |
 | ![](images/suo_icon.png) | [link](sparql-update-output) | Carrega triplas RDF em um banco de triplas como o Vituoso |
 | ![](images/se_icon.png) | [link](sparql-endpoint) | Extrai dados de um SPARQL Endpoint |
 | ![](images/srq_icon.png) | [link](sparql-run-query) | Executa uma query SPARQL |
-| ![](images/annotator_icon.png) | [link](annotator) | Anota uma tripla com termos de vocabulários e ontologias |
 | ![](images/owlinput_icon.png) | [link](owl-input) | Gerencia e busca ontologias e vocabulários |
-| ![](images/datacube_icon.png) | [link](data-cube) | Permite trabalhar com o vocabulário DataCube |
 | ![](images/turtlegenerator_icon.png) | [link](turtle-generator) | Converte arquivos .csv para .ttl |
-| ![](images/link_icon.png) | [link](Link-Discovery-Tool) | Faz a ligação de arquivos e sparql endpoints usando o silk |
 
 ## Boas Práticas do Kettle
 
@@ -117,10 +129,10 @@ Na criação de fluxos no Kettle, algumas boas práticas podem ser adotadas:
 
 ![Do it, dont do it](images/yes_no_commenting.png)
 
-4) **Use variáveis do Kettle.** O Kettle permite a adição de variáveis de ambiente que devem ser usadas quando o seu fluxo possuir algum input/output específico da sua máquina ou execução. Se um fluxo possui uma entrada de dados, não se deve colocar, por exemplo, o caminho /dados/rdf/ontologia.owl no step. Esse tipo de dado que precisa ser substituído dependendo de onde o ktr é executado deveria ficar em uma variável ${OWLINPUT}, dessa forma quando outra pessoa tiver de executar o seu fluxo não será necessário alterar nenhum step, somente as variáveis do ambiente. 
+4) **Use variáveis do Kettle.** O Kettle permite a adição de variáveis de ambiente que devem ser usadas quando o seu fluxo possuir algum input/output específico da sua máquina ou execução. Se um fluxo possui uma entrada de dados, não se deve colocar, por exemplo, o caminho /dados/rdf/ontologia.owl no step. Esse tipo de dado que precisa ser substituído dependendo de onde o ktr é executado deveria ficar em uma variável ${OWLINPUT}. Dessa forma quando outra pessoa tiver de executar o seu fluxo não será necessário alterar nenhum step, somente as variáveis do ambiente. 
 
 ![Do it, dont do it](images/yes_no_variables.png)
 
-5) **Use a opção de alinhar e distribuir do Kettle.** O Kettle possui a opção no botão direito do mouse de alinhar/distribuir os steps selecionados. Essa função é boa para ordenar para que eles sempre fiquem na mesma posição e com a mesma quantidade de espaço entre eles. 
+5) **Use a opção de alinhar e distribuir do Kettle.** O Kettle possui a opção no botão direito do mouse de alinhar/distribuir os steps selecionados. Essa função é boa para ordenar os steps para que eles sempre fiquem na mesma posição e com a mesma quantidade de espaço entre eles. 
 
 ![Do it, dont do it](images/yes_no_alignment.png)
