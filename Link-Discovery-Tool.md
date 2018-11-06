@@ -30,7 +30,7 @@ A aba de fornece a facilidade e descrever todos os prefixos que serão usados em
 
 ### Linkage Rules
 
-![](images/ldt_rules_example1.png)
+![](images/ldt_linkage_example1.png)
 
 Esta aba permite a criação de um grafo simplificado do Silk com n métricas e uma agregação. Por limitações da UI do Kettle, não é possível atualmente mais de uma agregação.
 
