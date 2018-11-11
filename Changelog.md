@@ -80,3 +80,9 @@
 ### Added
 
 - Link Discovery Tool que integra o Silk Single Machine ao Kettle
+
+## v1.8
+
+### Changed
+
+- Data Property Mapping e Object Property Mapping aceitam que o predicado venha do step anterior. 
