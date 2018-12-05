@@ -88,3 +88,9 @@
 - Data Property Mapping e Object Property Mapping aceitam que o predicado venha do step anterior. 
 - Bug do Owl Input não podendo ter o seu nome de step atualizado consertado
 - Bug da i18n do Sparql Update Output consertada.
+
+## v1.9
+
+### Changed
+
+- Conserta valores nulos no OwlInput e remove campos de saída desnecessários
