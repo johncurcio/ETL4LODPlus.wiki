@@ -21,7 +21,7 @@
 - apache httpclient 4.1.1 atualizado para versão 4.5.6
 - apache httpcore 4.1 atualizado para versão 4.4.10
 - jena 2.6 atualizado para versão 3.8.0
-- KettlePluginTools.jar maveninzado
+- KettlePluginTools.jar mavenizado
 
 ## v1.3
 
