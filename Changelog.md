@@ -11,7 +11,7 @@
 
 - i18n removida dos plugins dando preferência ao uso de pt-BR
 - removida compatibilidade dos plugins com arquivos criados na versão 1.0 do ELT4LOD
-- removida versão dos plugins DataPropertyMapping e ObjectPropertyMapping
+- removido número da versão dos plugins DataPropertyMapping e ObjectPropertyMapping
 
 ### Changed
 
