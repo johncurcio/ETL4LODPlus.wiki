@@ -31,7 +31,7 @@ Este step provê a habilidade de transformar os dados de entrada em sentenças R
 
 | Opção | Descrição |
 | :--- | :--- |
-| Descrição da unidade do DataSet| Descrição do que se encontra no arquivo .csv |
+| Descrição da unidade do DataSet| Descrição do que o conjunto de propriedades da entrada descreve |
 
 ### Definição da hierarquia
 
