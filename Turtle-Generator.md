@@ -1,6 +1,6 @@
 ## Descrição
 
-Este step tem a funcionalidade de transformar um arquivo .csv em RDF/Turtle dado um mapeamento para os campos desse arquivo. 
+Este step provê a habilidade de transformar os dados de entrada em sentenças RDF no formato RDF/Turtle dado um mapeamento para os campos desse arquivo. 
 
 ## Opções
 
