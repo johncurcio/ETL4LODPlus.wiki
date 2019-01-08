@@ -50,7 +50,7 @@ Suponha que os seguintes campos sejam retornados de um step [Data Property Mappi
 | :--- | :--- | :--- | :--- |
 | ex:obj0 | Ano | 2009 | http://www.w3.org/2002/07/owl#Ano |
 | ex:obj0 | Cultura | Banana | http://www.w3.org/2002/07/owl#Cultura |
-| ex:obj0 | Cultura | Banana | http://www.w3.org/2002/07/owl#Agrotoxico |
+| ex:obj0 | Agrotóxico | Herbicide | http://www.w3.org/2002/07/owl#Agrotoxico |
 
 O step Turtle generator transforma esses campos no conjunto de triplas:
 
