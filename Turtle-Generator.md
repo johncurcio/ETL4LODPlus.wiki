@@ -56,16 +56,16 @@ O step Turtle generator transforma esses campos no conjunto de triplas:
 
 | turtle |
 | :--- |
-| exProp:ano owl:sameAs &lt;http://www.w3.org/2002/07/owl#Ano&gt; . |
+| exProp:ano owl:sameAs &lt;http://www.w3.org/2002/07/owl#Ano&gt; ; |
 |                 rdf:label "Ano"@en . |
 |                                      |
 | exProp:cultura owl:sameAs &lt;http://www.w3.org/2002/07/owl#Cultura&gt; . |
 |                 rdf:label "Cultura"@en . |
 |                                      |
-| exProp:cultura owl:sameAs &lt;http://www.w3.org/2002/07/owl#Agrotoxico&gt; . |
+| exProp:cultura owl:sameAs &lt;http://www.w3.org/2002/07/owl#Agrotoxico&gt; ; |
 |                 rdf:label "Tipo de Agrotóxico"@en . |
 |                                      |
-| ex:obj0 &lt;http://www.w3.org/2002/07/owl#Ano&gt; "2009" . |
-|          &lt;http://www.w3.org/2002/07/owl#Cultura&gt; "Banana" . |
-|          &lt;http://www.w3.org/2002/07/owl#tipoAgrotoxico&gt; "Herbicide". |
+| ex:obj0 &lt;http://www.w3.org/2002/07/owl#Ano&gt; "2009" ; |
+|          &lt;http://www.w3.org/2002/07/owl#Cultura&gt; "Banana" ; |
+|          &lt;http://www.w3.org/2002/07/owl#tipoAgrotoxico&gt; "Herbicide"; |
 |          rdf:label "Uso de herbicida no plantio de banana em 2009". |
