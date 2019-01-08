@@ -43,3 +43,19 @@ Este step provê a habilidade de transformar os dados de entrada em sentenças R
 | Inserir o valor do atributo ("de", "xx") | Valor "de" do de-para do atributo |
 | Inserir uma label para esse atributo | Descrição do atributo |
 | Inserir a qual hierarquia esse atributo pertence ("para", "yy") | Valor "para" do de-para do atributo |
+
+Suponha que os seguintes campos sejam retornados de um step [Data Property Mapping](data-property-mapping):
+
+| Subject (Implícito) | predicate (Propriedades) | object | datatype |
+| :--- | :--- | :--- | :--- |
+| ex:obj0 | Ano | 2009 | http://www.w3.org/2002/07/owl#Ano |
+| ex:obj0 | Cultura | Banana | http://www.w3.org/2002/07/owl#Cultura |
+| ex:obj0 | Cultura | Banana | http://www.w3.org/2002/07/owl#Agrotoxico |
+
+O step Turtle generator transforma esses campos no conjunto de triplas:
+
+| ntriples |
+| :--- |
+| _ex:obj0 &lt;http://www.w3.org/2002/07/owl#Ano&gt; "2009" ._ |
+|          &lt;http://www.w3.org/2002/07/owl#Cultura&gt; "Banana" ._ |
+|          &lt;http://www.w3.org/2002/07/owl#tipoAgrotoxico&gt; "Herbicide" ._ |
