@@ -68,3 +68,4 @@ O step Turtle generator transforma esses campos no conjunto de triplas:
 | ex:obj0 &lt;http://www.w3.org/2002/07/owl#Ano&gt; "2009" . |
 |          &lt;http://www.w3.org/2002/07/owl#Cultura&gt; "Banana" . |
 |          &lt;http://www.w3.org/2002/07/owl#tipoAgrotoxico&gt; "Herbicide". |
+|          rdf:label "Uso de herbicida no plantio de banana em 2009". |
