@@ -54,7 +54,7 @@ Suponha que os seguintes campos sejam retornados de um step [Data Property Mappi
 
 O step Turtle generator transforma esses campos no conjunto de triplas:
 
-| ntriples |
+| turtle |
 | :--- |
 | _ex:obj0 &lt;http://www.w3.org/2002/07/owl#Ano&gt; "2009" . |
 |          &lt;http://www.w3.org/2002/07/owl#Cultura&gt; "Banana" . |
